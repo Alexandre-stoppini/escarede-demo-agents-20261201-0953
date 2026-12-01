@@ -1,0 +1,10 @@
+[
+  { "id": "S01", "lieu": "Passerelle du Gave", "danger": 5, "horodatage": "2026-07-14T08:05" },
+  { "id": "S02", "lieu": "Col d'Arrouyes", "danger": 2, "horodatage": "2026-07-14T08:12" },
+  { "id": "S03", "lieu": "Refuge de l'Estibète", "danger": 3, "horodatage": "2026-07-14T09:40" },
+  { "id": "S04", "lieu": "Lac d'Estibère", "danger": 5, "horodatage": "2026-07-14T07:55" },
+  { "id": "S05", "lieu": "Cabane de Sant Jòan", "danger": 1, "horodatage": "2026-07-14T10:02" },
+  { "id": "S06", "lieu": "Pic d'Arrouye", "danger": 3, "horodatage": "2026-07-14T09:15" },
+  { "id": "S07", "lieu": "Col de la Hourquette", "danger": 4, "horodatage": "2026-07-14T11:30" },
+  { "id": "S08", "lieu": "Pic de Hount Frèda", "danger": 2, "horodatage": "2026-07-14T06:50" }
+]

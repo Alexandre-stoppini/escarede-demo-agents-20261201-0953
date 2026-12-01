@@ -1,0 +1,8 @@
+[
+  {"id": "R1", "lieu": "Passerelle du Gave", "heures": 6, "gain": 9},
+  {"id": "R2", "lieu": "Lac d'Estibère", "heures": 5, "gain": 7},
+  {"id": "R3", "lieu": "Col de la Hourquette", "heures": 5, "gain": 7},
+  {"id": "R4", "lieu": "Refuge de l'Estibète", "heures": 3, "gain": 2},
+  {"id": "R5", "lieu": "Pic d'Arrouye", "heures": 2, "gain": 2},
+  {"id": "R6", "lieu": "Col d'Arrouyes", "heures": 4, "gain": 3}
+]
